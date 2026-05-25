@@ -1,0 +1,78 @@
+{
+  "Dutch Wikipedia Group Adam": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Dutch Wikipedia Group Dutchers": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Dutch Wikipedia Josephus Adriaansen": {
+    "exists": true,
+    "canonical": "Josephus Adriaansen"
+  },
+  "Dutch Wikipedia Zaandam": {
+    "exists": true,
+    "canonical": "Zaandam"
+  },
+  "Dutch Wikipedia North Sea Canal": {
+    "exists": true,
+    "canonical": "Noordzeekanaal"
+  },
+  "Dutch Wikipedia Kamp Vught": {
+    "exists": true,
+    "canonical": "Kamp Vught"
+  },
+  "Dutch Wikipedia Dutchers": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "English Wikipedia Group Adam": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "English Wikipedia Groep-Dutchers": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "English Wikipedia Josephus Adriaansen": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "English Wikipedia Dutch resistance": {
+    "exists": true,
+    "canonical": "Dutch resistance"
+  },
+  "English Wikipedia Zaandam": {
+    "exists": true,
+    "canonical": "Zaandam"
+  },
+  "English Wikipedia Bridge sabotage": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Dutch Wikipedia Hembrugbrug": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "Dutch Wikipedia Artillerie-inrichtingen": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "English Wikipedia North Sea Canal": {
+    "exists": true,
+    "canonical": "North Sea Canal"
+  },
+  "English Wikipedia Operation Garden Party": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "English Wikipedia Operation Arcade": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  "English Wikipedia Operation Calumet": {
+    "exists": false,
+    "error": "HTTP Error 404: Not Found"
+  }
+}

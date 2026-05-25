@@ -1,0 +1,5047 @@
+{
+  "Hembrug kranten": {
+    "numberOfRecords": 202,
+    "records": [
+      {
+        "date": "1977/10/13 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1977:10:13:29:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 13-10-1977 - 29",
+        "type": "Text"
+      },
+      {
+        "date": "1977/07/23 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1977:07:23:34:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 23-07-1977 - 34",
+        "type": "Text"
+      },
+      {
+        "date": "1977/07/23 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1977:07:23:60:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 23-07-1977 - 60",
+        "type": "Text"
+      },
+      {
+        "date": "1982/10/27 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1982:10:27:74:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 27-10-1982 - 74",
+        "type": "Text"
+      },
+      {
+        "date": "1982/10/27 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1982:10:27:99:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 27-10-1982 - 99",
+        "type": "Text"
+      },
+      {
+        "date": "1977/10/13 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1977:10:13:90:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 13-10-1977 - 90",
+        "type": "Text"
+      },
+      {
+        "date": "1970/12/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1970:12:18:119:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-12-1970 - 119",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:19:125:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-08-1983 - 125",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:19:128:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-08-1983 - 128",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:19:22:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-08-1983 - 22",
+        "type": "Text"
+      }
+    ]
+  },
+  "Hembrug boeken": {
+    "numberOfRecords": 399,
+    "records": [
+      {
+        "contributor": "Commissie van Advies inzake Oeververbinding Noordzeekanaal en IJ, Haarlem",
+        "date": "1954",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB39:250078000",
+        "language": "Nederlands",
+        "publisher": "Commissie van Advies inzake Oeververbinding Noordzeekanaal en IJ",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Oeververbindingen ",
+          "bruggen",
+          "Noordzeekanaal",
+          "IJ, Het",
+          "74.75 verkeer, transport (planologie)",
+          "Stedenbouw, architectuur, kunst, fotografie, film, radio, televisie"
+        ],
+        "title": "Rapport van de Commissie van Advies inzake Oeververbinding Noordzeekanaal en IJ",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB39",
+        "partName": "Delpher",
+        "publisherSpatial": "Haarlem",
+        "publisherString": "Commissie van Advies inzake Oeververbinding Noordzeekanaal en IJ",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:449439151",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB39:250078000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB39:250078000:00001",
+        "extent": "50 p",
+        "bookid": "MMKB39:250078000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Greup, G.M.",
+        "date": "1951",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB35:176929000",
+        "language": "Nederlands",
+        "publisher": [
+          "Kamer van Koophandel en Fabrieken voor Amsterdam",
+          "Ellerman Harms nv"
+        ],
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Noordzeekanaal",
+          "Gelegenheidsuitgaven (vorm)",
+          "15.70 geschiedenis van Europa"
+        ],
+        "title": "Drie-kwart eeuw Noordzeekanaal",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB35",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Amsterdam",
+          "Amsterdam"
+        ],
+        "publisherString": "Kamer van Koophandel en Fabrieken voor Amsterdam",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446256579",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB35:176929000:00005:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB35:176929000:00005",
+        "extent": "52 p., [1] uitsl. bl. graf",
+        "bookid": "MMKB35:176929000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "date": "[1954]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB39:250182000",
+        "language": "Nederlands",
+        "source": "Koninklijke Bibliotheek",
+        "title": "Streekplan voor de Zaanstreek",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB39",
+        "partName": "Delpher",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446285250",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB39:250182000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB39:250182000:00001",
+        "extent": "2 vol",
+        "bookid": "MMKB39:250182000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Vogelsang, W.",
+        "date": "1947",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:254964000",
+        "language": "Nederlands",
+        "publisher": "Brusse",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Dwight David Eisenhower (1890-1969) (ISNI 0000 0001 2145 0914) ",
+          "Zwaarden",
+          "Schenkingen",
+          "Metaalbewerking",
+          "21.91 metaalbewerking (decoratieve kunst)",
+          "0353 bbcb",
+          "353 bbcb Beeldende kunsten en kunstnijverheid → Middeleeuwen tot heden → Kunstnijverheid → Afzonderlijke hoofdstukken → Goud- en zilversmeedkunst (inclusief horlogemakerskunst, barometers) → Afzonderlijke landen → Nederland"
+        ],
+        "title": "Een gouden geschenk",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "Rotterdam",
+        "publisherString": "Brusse",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:44633734X",
+        "subtitle": [
+          "symbool van dankbaarheid voor de bevrijding van Nederland",
+          "het door H.M. de Koningin der Nederlanden aan Generaal Dwight D. Eisenhower aangeboden Eerezwaard"
+        ],
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:254964000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:254964000:00001",
+        "extent": "16 p",
+        "bookid": "MMKB45:254964000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Groot, Dirk Jan de",
+        "date": "cop. 1975",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB50:297634000",
+        "language": "Nederlands",
+        "publisher": "Klaas Woudt",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Dirk Jan de Groot (ISNI 0000 0003 9327 4280) ",
+          "Herinneringen (vorm)",
+          "autobiografieën",
+          "74.20 geografie van Nederland"
+        ],
+        "title": "Paipekoppies, of: Wat er nog onder de pet is blijven hangen",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB50",
+        "partName": "Delpher",
+        "publisherSpatial": "Zaandijk",
+        "publisherString": "Klaas Woudt",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:449698602",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB50:297634000:00005:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB50:297634000:00005",
+        "extent": "72 p",
+        "bookid": "MMKB50:297634000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Kamer van Koophandel en Fabrieken (Amsterdam)",
+        "date": "1907",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMTRES06:244360000",
+        "language": "Nederlands",
+        "publisher": "Amsterdamsche Boek- en Steendrukkerij",
+        "source": "Tresoar",
+        "subject": [
+          "Havens",
+          "15.70 geschiedenis van Europa"
+        ],
+        "title": "De haven van Amsterdam",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMTRES06",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "Amsterdamsche Boek- en Steendrukkerij",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446403881",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMTRES06:244360000:00007:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMTRES06:244360000:00007",
+        "extent": "85 p",
+        "bookid": "MMTRES06:244360000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Pelder, F.",
+        "creator": "Kwast, B.A.",
+        "date": "[1949?]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB47:275427000",
+        "language": "Nederlands",
+        "publisher": "J.B. Wolters",
+        "source": "Koninklijke Bibliotheek",
+        "subject": "Kinderboek",
+        "title": "De haven van IJmuiden",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB47",
+        "partName": "Delpher",
+        "publisherSpatial": "Groningen ; Djakarta",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:447424815",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB47:275427000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB47:275427000:00001",
+        "extent": "1 online resource (PDF, 36 pagina's)",
+        "isPartOf": "Nederland in woord en beeld",
+        "bookid": "MMKB47:275427000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Rijnsdorp, Cornelis",
+        "date": "1970",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB50:295570000",
+        "language": "Nederlands",
+        "publisher": "J.H. Kok N.V.",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "romans en novellen ; oorspr. - Nederlands",
+          "Proza (romans/novellen)"
+        ],
+        "title": "De schuldige",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB50",
+        "partName": "Delpher",
+        "publisherSpatial": "Kampen",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448509598",
+        "subtitle": "een verhaal uit het begin van deze eeuw",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB50:295570000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB50:295570000:00001",
+        "extent": "1 online resource (PDF, 123 pagina's)",
+        "isPartOf": "Lettergrepen",
+        "bookid": "MMKB50:295570000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen. Afdeling Zaandam en Oostzaan",
+        "date": "[1953]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB29:019327000",
+        "language": "Nederlands",
+        "publisher": "[Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen, Afd. Zaandam en Oostzaan",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen. Afdeling Zaandam en Oostzaan",
+          "horecabedrijf",
+          "Bedrijfswetenschappen"
+        ],
+        "title": "Jubileumuitgave van het 50-jarig bestaan van de Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen, Afd. Zaandam en Oostzaan",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB29",
+        "partName": "Delpher",
+        "publisherSpatial": "[Zaandam]",
+        "publisherString": "[Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen, Afd. Zaandam en Oostzaan",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446106321",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB29:019327000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB29:019327000:00001",
+        "extent": "[22] p",
+        "bookid": "MMKB29:019327000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": [
+          "Graaf, Wichert Arend de",
+          "Gemeente Amsterdam (Amsterdam). Dienst der Publieke werken"
+        ],
+        "date": "1940",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB33:205290000",
+        "language": "Nederlands",
+        "publisher": "Stadsdrukkerij",
+        "source": "Universiteitsbibliotheek Vrije Universiteit",
+        "subject": [
+          "Tunnels ",
+          "Voetgangers ",
+          "Autosnelwegen",
+          "Fietsverkeer",
+          "Plannen (vorm)",
+          "56.22 tunnelbouw"
+        ],
+        "title": "Ontwerp voor een tunnelverbinding onder het IJ",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB33",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "Stadsdrukkerij",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446910279",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB33:205290000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB33:205290000:00001",
+        "extent": "XV, 186 p",
+        "bookid": "MMKB33:205290000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "facets": [
+      {
+        "name": "periode",
+        "values": [
+          "0/20e_eeuw/ (399)"
+        ]
+      },
+      {
+        "name": "doctype",
+        "values": [
+          " (5)",
+          "Autobiografie (1)",
+          "Detectiveroman (1)",
+          "Familieroman (1)",
+          "Feestbundel (2)",
+          "Fictie (5)",
+          "Individuele biografie (2)",
+          "Jeugd (1)",
+          "Kinderboek (58)",
+          "Naslagwerk (algemeen) (2)",
+          "Non-fictie  (5)",
+          "Oorlogsroman (2)",
+          "Poëzie (1)",
+          "Psychologische roman (1)",
+          "Roman (2)",
+          "Secundaire jeugdliteratuur (1)",
+          "Sociale roman (3)",
+          "Stripverhaal (4)",
+          "Verhalenbundel (2)",
+          "Volwassenen (7)",
+          "Zeeverhaal (2)"
+        ]
+      }
+    ]
+  },
+  "Hembrug tijdschriften": {
+    "numberOfRecords": 202,
+    "records": [
+      {
+        "date": "1977/10/13 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1977:10:13:29:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 13-10-1977 - 29",
+        "type": "Text"
+      },
+      {
+        "date": "1977/07/23 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1977:07:23:34:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 23-07-1977 - 34",
+        "type": "Text"
+      },
+      {
+        "date": "1977/07/23 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1977:07:23:60:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 23-07-1977 - 60",
+        "type": "Text"
+      },
+      {
+        "date": "1982/10/27 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1982:10:27:74:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 27-10-1982 - 74",
+        "type": "Text"
+      },
+      {
+        "date": "1982/10/27 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1982:10:27:99:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 27-10-1982 - 99",
+        "type": "Text"
+      },
+      {
+        "date": "1977/10/13 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1977:10:13:90:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 13-10-1977 - 90",
+        "type": "Text"
+      },
+      {
+        "date": "1970/12/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1970:12:18:119:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-12-1970 - 119",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:19:125:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-08-1983 - 125",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:19:128:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-08-1983 - 128",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:19:22:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-08-1983 - 22",
+        "type": "Text"
+      }
+    ]
+  },
+  "Artillerie-inrichtingen kranten": {
+    "numberOfRecords": 38,
+    "records": [
+      {
+        "date": "1950/03/22 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1950:03:22:80:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 22-03-1950 - 80",
+        "type": "Text"
+      },
+      {
+        "date": "1955/11/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1955:11:19:9:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-11-1955 - 9",
+        "type": "Text"
+      },
+      {
+        "date": "1970/10/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1970:10:19:48:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-10-1970 - 48",
+        "type": "Text"
+      },
+      {
+        "date": "1971/12/16 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1971:12:16:84:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 16-12-1971 - 84",
+        "type": "Text"
+      },
+      {
+        "date": "1964/09/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1964:09:18:2:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-09-1964 - 2",
+        "type": "Text"
+      },
+      {
+        "date": "1938/10/01 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1938:10:01:3:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 01-10-1938 - 3",
+        "type": "Text"
+      },
+      {
+        "date": "1955/11/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1955:11:19:27:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-11-1955 - 27",
+        "type": "Text"
+      },
+      {
+        "date": "1964/02/27 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1964:02:27:37:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 27-02-1964 - 37",
+        "type": "Text"
+      },
+      {
+        "date": "1957/07/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1957:07:18:43:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-07-1957 - 43",
+        "type": "Text"
+      },
+      {
+        "date": "1949/02/12 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1949:02:12:75:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 12-02-1949 - 75",
+        "type": "Text"
+      }
+    ]
+  },
+  "Artillerie-inrichtingen boeken": {
+    "numberOfRecords": 183,
+    "records": [
+      {
+        "creator": "Jong, Albert de",
+        "date": "[1932]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMTRES06:239324000",
+        "language": "Nederlands",
+        "publisher": [
+          "Internationale Anti-Militaristische Vereeniging in Nederland. Brochurendepôt",
+          "Boek en brochuredepot I.A.M.V."
+        ],
+        "source": "Tresoar",
+        "subject": [
+          "oorlogvoering",
+          "Krijgskunde"
+        ],
+        "title": "Hoe werkt de bloedige internationale?",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMTRES06",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Internationale Anti-Militaristische Vereeniging in Nederland. Brochurendepôt",
+          "Krommenie"
+        ],
+        "publisherString": "Internationale Anti-Militaristische Vereeniging in Nederland. Brochurendepôt",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446384232",
+        "subtitle": [
+          "over kanonnen-koningen, bankiers en ministers",
+          "twee documenten"
+        ],
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMTRES06:239324000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMTRES06:239324000:00001",
+        "extent": "32 p",
+        "bookid": "MMTRES06:239324000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Jong, Albert de (fl. 1921)",
+        "date": "[1932]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB33:203624000",
+        "language": "Nederlands",
+        "publisher": "Boek- en Brochuredepot Internationale Anti Militaristische Vereeniging",
+        "source": "Universiteitsbibliotheek Vrije Universiteit",
+        "title": "Hoe werkt de vloedige internationale",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB33",
+        "partName": "Delpher",
+        "publisherSpatial": "Krommenie",
+        "publisherString": "Boek- en Brochuredepot Internationale Anti Militaristische Vereeniging",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446880981",
+        "subtitle": "over kanonnen, koningen, baniers en ministers",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB33:203624000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB33:203624000:00001",
+        "extent": "32 p",
+        "bookid": "MMKB33:203624000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Commissie voor de reorganisatie van de weermacht",
+        "date": "1934",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMTRES06:243185000",
+        "language": "Nederlands",
+        "source": "Tresoar",
+        "title": "Verslag van de Commissie voor de reorganisatie van de weermacht, ingesteld bij de gemeenschappelijke beschikking van den minister van staat, minister van koloniën en van den minister van defensie van 1 September 1933",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMTRES06",
+        "partName": "Delpher",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446399450",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMTRES06:243185000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMTRES06:243185000:00001",
+        "extent": "272 p",
+        "bookid": "MMTRES06:243185000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Sociografisch Bureau der Gemeente Zaandam (Zaandam)",
+        "date": "1949",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:256754000",
+        "language": "Nederlands",
+        "publisher": "Sociografisch Bureau der Gemeente Zaandam",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Sociaal-economische $ontwikkeling",
+          "15.70 geschiedenis van Europa"
+        ],
+        "title": "Een eeuw Zaandam 1870-1970",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "Zaandam",
+        "publisherString": "Sociografisch Bureau der Gemeente Zaandam",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446306177",
+        "subtitle": "sociaal-economische studies betreffende de historische en de vermoedelijke toekomstige ontwikkeling der gemeente Zaandam",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:256754000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:256754000:00001",
+        "extent": "135 p",
+        "bookid": "MMKB45:256754000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "date": "[1949]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:257204000",
+        "language": "Nederlands",
+        "publisher": "[Van Dorp]",
+        "source": "Koninklijke Bibliotheek",
+        "title": "Gedenkboek Technische Werkplaatsen van het Koninklijk Nederlands Indonesisch Leger",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "[Bandung]",
+        "publisherString": "[Van Dorp]",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446312193",
+        "subtitle": "Artillerie-Inrichtingen 1923-1942, Leger-Productie-Bedrijven 1947-1949",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:257204000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:257204000:00001",
+        "alternative": "Leger Produktie Bedrijven : gedenk-boek",
+        "extent": "123 p",
+        "bookid": "MMKB45:257204000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Hulst, W.G. van de (Jr.)",
+        "creator": "Bruin, G. de",
+        "date": "1952",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB35:176557000",
+        "language": "Nederlands",
+        "publisher": [
+          "Nederlandsche Springstoffenfabrieken",
+          "Nederlandsche Springstoffenfabrieken"
+        ],
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Krijgsman, Muiden",
+          "Nederlandsche $Springstoffenfabrieken",
+          "Buskruit ",
+          "Gelegenheidsuitgaven (vorm)",
+          "springstoffen",
+          "58.21 brandstoftechnologie",
+          "0292 cz",
+          "292 cz Sociale wetenschappen → Economie → Beschrijving van industrieën en produkten → Metaalindustrieën → Afzonderlijke industrieën"
+        ],
+        "title": "Buscruytmaeckers",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB35",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Nederlandsche Springstoffenfabrieken",
+          "Amsterdam"
+        ],
+        "publisherString": "Nederlandsche Springstoffenfabrieken",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:44622216X",
+        "subtitle": "ervaringen en lotgevallen van een merkwaardig bedrijf in Holland",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB35:176557000:00007:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB35:176557000:00007",
+        "extent": "139 p",
+        "bookid": "MMKB35:176557000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": [
+          "Vooys, I.P. de",
+          "Spaich, J.C."
+        ],
+        "date": "[1920]",
+        "identifier": "http://resolver.kb.nl/resolve?urn=MMKB31:030163000",
+        "language": "Nederlands",
+        "publisher": "[[uitgever niet vastgesteld]",
+        "source": "Universitaire Bibliotheken Leiden",
+        "title": "Verslag der commissie in zake den vredesarbeid der artillerie-inrichtingen",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "digitizationProject": "MMKB31",
+        "partName": "Delpher",
+        "publisherSpatial": "['s Gravenhage]]",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:435762400",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB31:030163000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB31:030163000:00001",
+        "extent": "1 online resource (PDF, 105 pagina's)",
+        "bookid": "MMKB31:030163000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "date": "1924",
+        "identifier": "http://resolver.kb.nl/resolve?urn=MMKB02:000119760",
+        "language": "Nederlands",
+        "publisher": "[s.n.]",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "0217",
+          "217 Rechtswetenschap → Staats- en administratief recht → Administratief recht → Bijzondere onderwerpen (van administratief recht) → Militair recht"
+        ],
+        "title": "Verslag van de Commissie van onderzoek voor de Artillerie-Inrichtingen met beknopte memorie der Directie",
+        "type": [
+          "boek",
+          "text",
+          "online resource"
+        ],
+        "digitizationProject": "MMKB02",
+        "partName": "Delpher",
+        "publisherSpatial": "'s-Gravenhage]",
+        "publisherString": "[s.n.]",
+        "recordIdentifier": "http://opc4.kb.nl/DB=1/PPN?PPN=374348219",
+        "seq": "-",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB02:000119760:00003:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB02:000119760:00003",
+        "bookid": "MMKB02:000119760",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": [
+          "Ministerie van Financiën",
+          "Centraal Bureau voor de Statistiek"
+        ],
+        "date": "[1946]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:256562000",
+        "language": "Nederlands",
+        "publisher": "[Ministerie van Financiën",
+        "source": "Koninklijke Bibliotheek",
+        "title": "De rijksfinanciën gedurende de oorlogsjaren 1940-1944 in vergelijking met den toestand dier financiën in vorige jaren",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "['s-Gravenhage]",
+        "publisherString": "[Ministerie van Financiën",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:44630431X",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:256562000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:256562000:00001",
+        "extent": "XXIV, 42 p",
+        "bookid": "MMKB45:256562000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Commissie, ingesteld bij Beschikking van den Minister van Oorlog dd. 20 Januari 1906, 4e Afd., Nr.1, inzake de Artillerie-Inrichtingen",
+        "date": "1907",
+        "identifier": "http://resolver.kb.nl/resolve?urn=MMKB18A:019963000",
+        "language": "Nederlands",
+        "publisher": "Mouton",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "1511",
+          "1511 Aanhangsel → Militaire wetenschappen"
+        ],
+        "title": "Verslag van de commissie, ingesteld bij Beschikking van den Minister van Oorlog dd. 20 Januari 1906, IVe Afd., Nr.1, inzake de Artillerie-Inrichtingen",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "digitizationProject": "MMKB18A",
+        "partName": "Delpher",
+        "publisherSpatial": "'s-Gravenhage",
+        "publisherString": "Mouton",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:429830246",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB18A:019963000:00005:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB18A:019963000:00005",
+        "extent": "135 p",
+        "bookid": "MMKB18A:019963000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "facets": [
+      {
+        "name": "periode",
+        "values": [
+          "0/20e_eeuw/ (181)",
+          "0/21e_eeuw/ (2)"
+        ]
+      },
+      {
+        "name": "doctype",
+        "values": [
+          " (7)",
+          "Autobiografie (1)",
+          "Fictie (1)",
+          "Handelseditie van proefschrift (1)",
+          "Historische roman (1)",
+          "Kinderboek (3)",
+          "Non-fictie  (7)",
+          "Volwassenen (7)"
+        ]
+      }
+    ]
+  },
+  "Zaandam kranten": {
+    "numberOfRecords": 1090,
+    "records": [
+      {
+        "date": "1984/02/10 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1984:02:10:2:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 10-02-1984 - 2",
+        "type": "Text"
+      },
+      {
+        "date": "1950/05/30 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1950:05:30:67:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 30-05-1950 - 67",
+        "type": "Text"
+      },
+      {
+        "date": "1981/03/08 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1981:03:08:75:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 08-03-1981 - 75",
+        "type": "Text"
+      },
+      {
+        "date": "1954/12/11 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1954:12:11:32:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 11-12-1954 - 32",
+        "type": "Text"
+      },
+      {
+        "date": "1984/02/09 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1984:02:09:164:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 09-02-1984 - 164",
+        "type": "Text"
+      },
+      {
+        "date": "1959/07/24 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1959:07:24:28:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 24-07-1959 - 28",
+        "type": "Text"
+      },
+      {
+        "date": "1956/01/13 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1956:01:13:42:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 13-01-1956 - 42",
+        "type": "Text"
+      },
+      {
+        "date": "1984/02/09 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1984:02:09:170:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 09-02-1984 - 170",
+        "type": "Text"
+      },
+      {
+        "date": "1950/06/22 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1950:06:22:2:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 22-06-1950 - 2",
+        "type": "Text"
+      },
+      {
+        "date": "1964/08/03 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1964:08:03:47:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 03-08-1964 - 47",
+        "type": "Text"
+      }
+    ]
+  },
+  "Zaandam boeken": {
+    "numberOfRecords": 4078,
+    "records": [
+      {
+        "creator": "Diederich, J.",
+        "date": "[i.e. 1949]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB35:166659000",
+        "language": "Nederlands",
+        "publisher": "Stenfert Kroese",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "0263 c",
+          "263 c Sociale wetenschappen → Sociografie → Regionaal"
+        ],
+        "title": "De bevolking van Zaandam",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB35",
+        "partName": "Delpher",
+        "publisherSpatial": "Leiden",
+        "publisherString": "Stenfert Kroese",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446142352",
+        "subtitle": "een demografie op sociografische grondslag",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB35:166659000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB35:166659000:00001",
+        "extent": "VIII, 210 p",
+        "isPartOf": "Sociologische en sociografische studiën ",
+        "bookid": "MMKB35:166659000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen. Afdeling Zaandam en Oostzaan",
+        "date": "[1953]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB29:019327000",
+        "language": "Nederlands",
+        "publisher": "[Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen, Afd. Zaandam en Oostzaan",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen. Afdeling Zaandam en Oostzaan",
+          "horecabedrijf",
+          "Bedrijfswetenschappen"
+        ],
+        "title": "Jubileumuitgave van het 50-jarig bestaan van de Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen, Afd. Zaandam en Oostzaan",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB29",
+        "partName": "Delpher",
+        "publisherSpatial": "[Zaandam]",
+        "publisherString": "[Nederlandse Bond van Hotels, Café's, Restaurants en Slijterijen, Afd. Zaandam en Oostzaan",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446106321",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB29:019327000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB29:019327000:00001",
+        "extent": "[22] p",
+        "bookid": "MMKB29:019327000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": [
+          "Gonnet, C.J.",
+          "Driessen, H.L."
+        ],
+        "date": "1919",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMTRES06:238177000",
+        "language": "Nederlands",
+        "publisher": "Algemeene Landsdrukkerij",
+        "source": "Tresoar",
+        "subject": [
+          "Archiefinventarissen (vorm)",
+          "15.70 geschiedenis van Europa"
+        ],
+        "title": "Archieven van Zaanland",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMTRES06",
+        "partName": "Delpher",
+        "publisherSpatial": "'s Gravenhage",
+        "publisherString": "Algemeene Landsdrukkerij",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446379891",
+        "subtitle": [
+          "Westzaan, Krommenie-Krommeniedijk, Oostzaan, Zaandam, Jisp, Wormer, Assendelft",
+          "1917-1918"
+        ],
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMTRES06:238177000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMTRES06:238177000:00001",
+        "extent": "2 dl. (189, 112 p.) in 1 bd",
+        "bookid": "MMTRES06:238177000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Sociografisch Bureau der Gemeente Zaandam (Zaandam)",
+        "date": "1949",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:256754000",
+        "language": "Nederlands",
+        "publisher": "Sociografisch Bureau der Gemeente Zaandam",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Sociaal-economische $ontwikkeling",
+          "15.70 geschiedenis van Europa"
+        ],
+        "title": "Een eeuw Zaandam 1870-1970",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "Zaandam",
+        "publisherString": "Sociografisch Bureau der Gemeente Zaandam",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446306177",
+        "subtitle": "sociaal-economische studies betreffende de historische en de vermoedelijke toekomstige ontwikkeling der gemeente Zaandam",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:256754000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:256754000:00001",
+        "extent": "135 p",
+        "bookid": "MMKB45:256754000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Duijs, J.E.W.",
+        "date": "[1919]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB33:203786000",
+        "language": "Nederlands",
+        "publisher": "\"Ontwikkeling\"",
+        "source": "Universiteitsbibliotheek Vrije Universiteit",
+        "subject": [
+          "1475 accb",
+          "1475 accb Politieke wetenschappen → Socialisme, anarchisme, communisme → Geschiedenis van het socialisme → Regionaal → Nederland"
+        ],
+        "title": "Rood Zaandam!",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB33",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "\"Ontwikkeling\"",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446910449",
+        "subtitle": "Zaandam onder sociaal-dem. bewind",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB33:203786000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB33:203786000:00001",
+        "extent": "48 p",
+        "bookid": "MMKB33:203786000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Honig, Gerrit Jan",
+        "date": "1952",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB35:167193000",
+        "language": "Nederlands",
+        "publisher": "Out",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Families",
+          "Geschiedenis (vorm)",
+          "0293 cfab",
+          "1383 cbd",
+          "293 cfab Sociale wetenschappen → Economie → Beschrijving van industrieën en produkten → Papierindustrie → Inleiding → Biografieën; genealogie",
+          "1383 cbd Hulpwetenschappen → Geslacht- en wapenkunde → Regionale werken → Nederland → Geslachten, personen"
+        ],
+        "title": "Uit den gulden bijkorf",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB35",
+        "partName": "Delpher",
+        "publisherSpatial": "Koog aan de Zaan",
+        "publisherString": "Out",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446147265",
+        "subtitle": "genealogisch-historisch-economische studiën over Zaansche families",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB35:167193000:00007:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB35:167193000:00007",
+        "alternative": "Stamboek familie Smit. - Koog a.d. Zaan, 1924-1935 (2 dl.)",
+        "extent": "478 p., [18] bl. pl",
+        "bookid": "MMKB35:167193000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Dinkelberg, J.J.",
+        "date": "[1948]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:257475000",
+        "language": "Nederlands",
+        "publisher": "Zaansche Vereeniging voor Vreemdelingenverkeer",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "0332 d",
+          "0632 il"
+        ],
+        "title": "50 jaren Zaanstreek",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "Zaandam",
+        "publisherString": "Zaansche Vereeniging voor Vreemdelingenverkeer",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446314706",
+        "subtitle": "(en nog ver daarvoor)",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:257475000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:257475000:00001",
+        "extent": "243 p",
+        "bookid": "MMKB45:257475000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Huig, G.C.",
+        "date": "1946",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:254686000",
+        "language": "Nederlands",
+        "publisher": "Huig",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Wereldoorlog II ; verzet",
+          "Wereldoorlog II ; Nederland",
+          "Zaanstreek",
+          "Geschiedenis, levensbeschrijving"
+        ],
+        "title": "De Zaanstreek in droeve en blijde dagen, 1940-1945",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "Zaandam",
+        "publisherString": "Huig",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446334723",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:254686000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:254686000:00001",
+        "extent": "[80] p",
+        "bookid": "MMKB45:254686000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Schillemans, Cornelis Adrianus",
+        "date": "1947",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:256612000",
+        "language": "Nederlands",
+        "publisher": "Martinus-Nijhoff",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Houthandel ",
+          "Veilingen",
+          "Proefschriften (vorm)",
+          "15.70 geschiedenis van Europa"
+        ],
+        "title": "De houtveilingen van Zaandam in de jaren 1655-1811",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "'s-Gravenhage",
+        "publisherString": "Martinus-Nijhoff",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446304816",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:256612000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:256612000:00001",
+        "extent": "X, 145 p",
+        "bookid": "MMKB45:256612000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Loosjes, Petrus (Az.)",
+        "creator": "Loosjes, Adriaan",
+        "date": "1794",
+        "identifier": "http://resolver.kb.nl/resolve?urn=dpo:3346:mpeg21",
+        "language": "Nederlands",
+        "publisher": [
+          "Bohn, François Haarlem, 1781-1814",
+          "Loosjes Pz, Adriaan Haarlem, 1783-1803"
+        ],
+        "source": "Universitaire Bibliotheken Leiden",
+        "subject": [
+          "74.00",
+          "15.70",
+          "Geography",
+          "History (Netherlands)"
+        ],
+        "title": "Beschrĳving van de Zaanlandsche dorpen.",
+        "type": [
+          "boek",
+          "text"
+        ],
+        "digitizationProject": "dpo",
+        "publisherSpatial": [
+          "Bohn, François Haarlem, 1781-1814",
+          "Loosjes Pz, Adriaan Haarlem, 1783-1803"
+        ],
+        "publisherString": "Bohn, François Haarlem, 1781-1814",
+        "recordIdentifier": "153231211",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=dpo:3346:mpeg21:0003:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=dpo:3346:mpeg21:0003",
+        "extent": "366",
+        "bookid": "dpo3346",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "OutOfCopyrightInEU-EDBOLeiden"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "OutOfCopyrightInEU-EDBOLeiden"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "OutOfCopyrightInEU-EDBOLeiden"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "OutOfCopyrightInEU-EDBOLeiden"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "OutOfCopyrightInEU-EDBOLeiden"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "facets": [
+      {
+        "name": "periode",
+        "values": [
+          "0/17e_eeuw/ (1)",
+          "0/18e_eeuw/ (548)",
+          "0/19e_eeuw/ (56)",
+          "0/20e_eeuw/ (3436)",
+          "0/21e_eeuw/ (37)"
+        ]
+      },
+      {
+        "name": "doctype",
+        "values": [
+          " (112)",
+          "Autobiografie (12)",
+          "Bibliografie Bibliografie (6)",
+          "Biografie (1)",
+          "Bloemlezing (1)",
+          "Catalogus (3)",
+          "Collectieve biografie  (2)",
+          "Congres (16)",
+          "Detectiveroman (1)",
+          "Drama (2)",
+          "Encyclopedie (8)",
+          "Familieroman (3)",
+          "Feestbundel (8)",
+          "Fictie (44)",
+          "Gedenkbundel (2)",
+          "Historische roman (9)",
+          "Humoristische roman (6)",
+          "Individuele biografie (6)",
+          "Jeugd (12)",
+          "Kinderboek (449)",
+          "Kinderleven (2)",
+          "Naslagwerk (algemeen) (4)",
+          "Niet nader omschreven (1)",
+          "Non-fictie  (127)",
+          "Oorlogsroman (2)",
+          "Overheidsinstelling (1)",
+          "Poëzie (5)",
+          "Proefschrift (4)",
+          "Protestants milieu (4)",
+          "Psychologische roman (7)",
+          "Rijksoverheid en provinciaal bestuur (2)",
+          "Roman (4)",
+          "Science fiction (1)",
+          "Secundaire jeugdliteratuur (31)",
+          "Sociale roman (5)",
+          "Streek- en boerenroman (4)",
+          "Stripverhaal (2)",
+          "Verhalenbundel (22)",
+          "Verzetsroman (1)",
+          "Volwassenen (150)",
+          "Wetteksten (1)",
+          "Woordenboek (7)",
+          "Zeeverhaal (3)"
+        ]
+      }
+    ]
+  },
+  "Dutchers kranten": {
+    "numberOfRecords": 0,
+    "records": []
+  },
+  "Dutchers boeken": {
+    "numberOfRecords": 9,
+    "records": [
+      {
+        "contributor": "Graaff, C. de",
+        "creator": "Field, Peter",
+        "date": "1954",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB39:250421000",
+        "language": "Nederlands",
+        "publisher": "Uitgeversmaatschappij \"De Combinatie\" N.V.",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "romans en novellen ; vertaald",
+          "Proza (romans/novellen)"
+        ],
+        "title": "In tweestrijd",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB39",
+        "partName": "Delpher",
+        "publisherSpatial": "Rotterdam",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446287148",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB39:250421000:00005:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB39:250421000:00005",
+        "extent": "1 online resource (PDF, 208 pagina's)",
+        "bookid": "MMKB39:250421000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Amerikaanse letterkunde; geschiedenis",
+        "creator": "Kranendonk, A.G. van",
+        "date": "1946",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:255638000",
+        "language": "Nederlands",
+        "publisher": "Van Oorschot",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Bellettrie",
+          "Amerikaans",
+          "Geschiedenis (vorm)",
+          "18.06 Anglo-Amerikaanse letterkunde",
+          "0482",
+          "482 Taal- en letterkunde → Engelse taal- en letterkunde → Letterkunde → Geschiedenis en literaire kritiek"
+        ],
+        "title": "Geschiedenis van de Amerikaanse literatuur",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "Van Oorschot",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446369462",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:255638000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:255638000:00001",
+        "extent": "332 p",
+        "isPartOf": "Geschiedenis van de Amerikaanse literatuur /  A.G. van Kranendonk",
+        "bookid": "MMKB45:255638000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": [
+          "Sevensma, T.P.",
+          "Schmook, G.",
+          "Krimpen, H. van"
+        ],
+        "date": "[1956-1962]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB53:312855000",
+        "language": "Nederlands",
+        "publisher": [
+          "Van Loghum Slaterus [etc.]",
+          "Standaard"
+        ],
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Encyclopedieën (vorm)",
+          "01.22 algemene encyclopedieën"
+        ],
+        "title": "Zoek-licht encyclopedie",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB53",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Arnhem [etc.]]",
+          "Antwerpen [etc.]"
+        ],
+        "publisherString": "Van Loghum Slaterus [etc.]",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448642565",
+        "subtitle": "vraagbaak voor Noord- en Zuid-Nederland in tien delen",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB53:312855000:00005:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB53:312855000:00005",
+        "alternative": "Zoeklicht",
+        "extent": "11 dl.",
+        "bookid": "MMKB53:312855000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": [
+          "Meer, P. van der",
+          "Baur, F.",
+          "Engelbregt, L."
+        ],
+        "date": "1949-1955",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:254277000",
+        "language": "Nederlands",
+        "publisher": [
+          "Uitg. Mij. Joost van den Vondel",
+          "Standaard-Boekhandel"
+        ],
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Encyclopedieën (vorm)",
+          "01.22 algemene encyclopedieën",
+          "0002 abe",
+          "2 abe Algemeen; Encyclopedische werken → Encyclopedieën → Europa → Nederland, België"
+        ],
+        "title": "De Katholieke Encyclopaedie",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Amsterdam",
+          "Antwerpen"
+        ],
+        "publisherString": "Uitg. Mij. Joost van den Vondel",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446324930",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:254277000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:254277000:00001",
+        "extent": "25 dl",
+        "bookid": "MMKB45:254277000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Aerts, J.",
+        "date": "[1963-1977]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB48:283585000",
+        "language": "Nederlands",
+        "publisher": "Brand [etc.]",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Bellettrie",
+          "Encyclopedieën (vorm)",
+          "letterkunde",
+          "encyclopedieën",
+          "17.76 geschiedenis van de wereldliteratuur",
+          "Literatuurgeschiedenis en -kritiek",
+          "365 b",
+          "365 b Taal- en letterkunde → Algemene taalwetenschap; algemene literatuurwetenschap → Algemene literatuurwetenschap"
+        ],
+        "title": "Moderne encyclopedie der wereldliteratuur",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB48",
+        "partName": "Delpher",
+        "publisherSpatial": "Hilversum [etc.]]",
+        "publisherString": "Brand [etc.]",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:44813795X",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB48:283585000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB48:283585000:00001",
+        "extent": "9 dl",
+        "bookid": "MMKB48:283585000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Buddingh', C.",
+        "date": "1954",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB39:251156000",
+        "language": "Nederlands",
+        "publisher": [
+          "Bruna",
+          "Bezige Bij"
+        ],
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Wereldliteratuur",
+          "Encyclopedieën (vorm)",
+          "literatuurgeschiedenis",
+          "encyclopedieën",
+          "17.70 algemene literatuurwetenschap: algemeen",
+          "Encyclopedie",
+          "Literatuurgeschiedenis en -kritiek",
+          "0365 baa",
+          "365 baa Taal- en letterkunde → Algemene taalwetenschap; algemene literatuurwetenschap → Algemene literatuurwetenschap → Inleiding → Woordenboeken, encyclopedieën, lexica"
+        ],
+        "title": "Encyclopedie voor de wereldliteratuur",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB39",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Utrecht",
+          "Amsterdam"
+        ],
+        "publisherString": "Bruna",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446293091",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB39:251156000:00008:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB39:251156000:00008",
+        "extent": "800 p",
+        "bookid": "MMKB39:251156000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": [
+          "Brünner, E.C.G.",
+          "Nierstrasz, H.F."
+        ],
+        "date": "1925-1932",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB33:202075000",
+        "language": "Nederlands",
+        "publisher": "Oosthoek",
+        "source": "Universiteitsbibliotheek Vrije Universiteit",
+        "title": "Oosthoek's geïllustreerde encyclopaedie",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB33",
+        "partName": "Delpher",
+        "publisherSpatial": "Utrecht",
+        "publisherString": "Oosthoek",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446779458",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB33:202075000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB33:202075000:00001",
+        "extent": "12 dl",
+        "bookid": "MMKB33:202075000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Bense, Johan Frederik",
+        "date": "1939",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB33:207342000",
+        "language": "Engels",
+        "publisher": "Nijhoff",
+        "source": "Universiteitsbibliotheek Vrije Universiteit",
+        "subject": [
+          "Engels",
+          "Leenwoorden",
+          "Nederlands",
+          "Woordenboeken (vorm)",
+          "18.04 Engelse taalkunde"
+        ],
+        "title": "A dictionary of the Low-Dutch element in the English vocabulary",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB33",
+        "partName": "Delpher",
+        "publisherSpatial": "The Hague",
+        "publisherString": "Nijhoff",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:44671433X",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB33:207342000:00007:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB33:207342000:00007",
+        "extent": "XXXII, 663 p",
+        "bookid": "MMKB33:207342000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": [
+          "Bruyne, E. de",
+          "Hiltermann, G.B.J.",
+          "Hoetink, H.R."
+        ],
+        "date": "1947-1954",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB45:254168000",
+        "language": "Nederlands",
+        "publisher": "Elsevier",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Nederlands",
+          "Encyclopedieën (vorm)",
+          "encyclopedieën",
+          "01.22 algemene encyclopedieën",
+          "Algemeen",
+          "0002 abe",
+          "2 abe Algemeen; Encyclopedische werken → Encyclopedieën → Europa → Nederland, België"
+        ],
+        "title": "Winkler Prins encyclopaedie",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB45",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam [etc.]",
+        "publisherString": "Elsevier",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446324183",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB45:254168000:00006:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB45:254168000:00006",
+        "alternative": "Winkler Prins' geïllustreerde encyclopaedie. - 1870-1882",
+        "extent": "18 dl",
+        "bookid": "MMKB45:254168000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "facets": [
+      {
+        "name": "periode",
+        "values": [
+          "0/20e_eeuw/ (9)"
+        ]
+      },
+      {
+        "name": "doctype",
+        "values": [
+          "Encyclopedie (1)"
+        ]
+      }
+    ]
+  },
+  "Adam kranten": {
+    "numberOfRecords": 738,
+    "records": [
+      {
+        "date": "1950/10/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1950:10:19:30:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-10-1950 - 30",
+        "type": "Text"
+      },
+      {
+        "date": "1950/07/08 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1950:07:08:72:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 08-07-1950 - 72",
+        "type": "Text"
+      },
+      {
+        "date": "1980/06/16 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1980:06:16:136:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 16-06-1980 - 136",
+        "type": "Text"
+      },
+      {
+        "date": "1979/06/07 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1979:06:07:189:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 07-06-1979 - 189",
+        "type": "Text"
+      },
+      {
+        "date": "1975/08/06 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1975:08:06:140:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 06-08-1975 - 140",
+        "type": "Text"
+      },
+      {
+        "date": "1975/08/06 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1975:08:06:65:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 06-08-1975 - 65",
+        "type": "Text"
+      },
+      {
+        "date": "1978/05/22 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1978:05:22:58:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 22-05-1978 - 58",
+        "type": "Text"
+      },
+      {
+        "date": "1953/04/22 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1953:04:22:73:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 22-04-1953 - 73",
+        "type": "Text"
+      },
+      {
+        "date": "1964/12/13 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1964:12:13:32:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 13-12-1964 - 32",
+        "type": "Text"
+      },
+      {
+        "date": "1980/06/09 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1980:06:09:110:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 09-06-1980 - 110",
+        "type": "Text"
+      }
+    ]
+  },
+  "Adam groep boeken": {
+    "numberOfRecords": 9196,
+    "records": [
+      {
+        "contributor": "Van Stiphout, Stef",
+        "creator": "Fleming, Ronald",
+        "date": "[tussen 1960 en 1964]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB48:285589000",
+        "language": "Nederlands",
+        "publisher": [
+          "N.V. Zuid-Nederlandse uitgeverij",
+          "Offsetdruk Arte"
+        ],
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Televisieboeken",
+          "Cowboyverhalen",
+          "jeugdboeken ; verhalen",
+          "Kinderboek",
+          "Kinderboeken, stripverhalen"
+        ],
+        "title": "Landroof",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB48",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Antwerpen ; Amsterdam",
+          "Mechelen"
+        ],
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448121964",
+        "thumbnail": "https://resolver.dmz.kb.nl/resolve?urn=MMKB48:285589000:00001:image",
+        "titlePage": "https://resolver.dmz.kb.nl/resolve?urn=MMKB48:285589000:00001",
+        "extent": "1 online resource (PDF, 37 ongenummerde pagina's)",
+        "isPartOf": "Bonanza ",
+        "bookid": "MMKB48:285589000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Plantema, Gerard",
+        "date": "cop. 1949",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB47:275461000",
+        "language": "Nederlands",
+        "publisher": "M. Stenvert & Zoon",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Wereldoorlog II",
+          "Jongensboeken",
+          "Avonturenverhalen",
+          "Kinderboek"
+        ],
+        "title": "Lex ontmaskert het complot",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB47",
+        "partName": "Delpher",
+        "publisherSpatial": "Meppel",
+        "publisherString": "M. Stenvert & Zoon",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:447436120",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB47:275461000:00007:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB47:275461000:00007",
+        "extent": "180 p",
+        "bookid": "MMKB47:275461000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Zeelen, Filippus Johannes",
+        "date": "1956",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB53:310438000",
+        "language": "Nederlands",
+        "publisher": "Excelsior",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "",
+          "1506 acn",
+          "1506 acn Aanhangsel → Wiskunde en natuurwetenschappen → Algemeen → Dissertaties → Leiden"
+        ],
+        "title": "Stearoyl-aminozuren",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB53",
+        "partName": "Delpher",
+        "publisherSpatial": "Den Haag",
+        "publisherString": "Excelsior",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448686805",
+        "subtitle": "synthese, spreiding en photochemie",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB53:310438000:00005:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB53:310438000:00005",
+        "extent": "72 p",
+        "bookid": "MMKB53:310438000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": [
+          "Leeuwe, H.H.J. de",
+          "Uitman, J.E."
+        ],
+        "date": "1966",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB48:286880000",
+        "language": "Nederlands",
+        "publisher": "Oosthoek",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Toneel",
+          "toneelkunst",
+          "danskunst",
+          "24.00 theaterwetenschap, film- en televisiewetenschap, muziekwetenschap: algemeen",
+          "Woordenboek",
+          "Stedenbouw, architectuur, kunst, fotografie, film, radio, televisie",
+          "361 a",
+          "362",
+          "361 a Muziekwetenschap; Recreatieve kunsten → Recreatieve kunsten → Theater → Inleiding",
+          "362 Muziekwetenschap; Recreatieve kunsten → Recreatieve kunsten → Danskunst"
+        ],
+        "title": "Toneel en dans",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB48",
+        "partName": "Delpher",
+        "publisherSpatial": "Utrecht",
+        "publisherString": "Oosthoek",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448137968",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB48:286880000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB48:286880000:00001",
+        "extent": "219 p., [36] p. pl",
+        "isPartOf": "Oosthoeks lexicons",
+        "bookid": "MMKB48:286880000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": [
+          "Goldscheider, Cécile",
+          "Rodin"
+        ],
+        "date": "[1956]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB53:312326000",
+        "language": [
+          "Nederlands",
+          "Frans"
+        ],
+        "publisher": "Stedelijk Museum",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "François Auguste René Rodin (1840-1917) (ISNI 0000 0001 2128 0580) ",
+          "Porte de l'enfer (Rodin)",
+          "Tentoonstellingscatalogi (vorm)",
+          "21.91 metaalbewerking (decoratieve kunst)",
+          "0337 q",
+          "0310 r",
+          "337 q Beeldende kunsten en kunstnijverheid → Middeleeuwen tot heden → Beeldhouwkunst → Leven en werken van beeldhouwers → Afzonderlijke landen → Frankrijk",
+          "310 r-t Beeldende kunsten en kunstnijverheid → Algemeen gedeelte → Museumwerken en catalogi → Tentoonstellingen"
+        ],
+        "title": "De Hellepoort",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB53",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "Stedelijk Museum",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448644991",
+        "subtitle": "Rodin",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB53:312326000:00006:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB53:312326000:00006",
+        "alternative": [
+          "De Hellepoort, Rodin",
+          "De Hellepoort van Auguste Rodin, met 60 voorstudies",
+          "Rodin: De Hellepoort"
+        ],
+        "extent": "[24] p",
+        "isPartOf": "Catalogi / Stedelijk Museum Amsterdam ",
+        "bookid": "MMKB53:312326000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Nederlandsch Economisch Instituut (Rotterdam). Afd. Regionaal Onderzoek",
+        "date": "1954",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB39:250148000",
+        "language": "Nederlands",
+        "publisher": "Nederlandsch Economisch Instituut",
+        "source": "Koninklijke Bibliotheek",
+        "title": "Onderzoek naar de behoefte aan universitair onderwijs in de gemeente Rotterdam",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB39",
+        "partName": "Delpher",
+        "publisherSpatial": "Rotterdam",
+        "publisherString": "Nederlandsch Economisch Instituut",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:449439224",
+        "subtitle": "interim-rapport",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB39:250148000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB39:250148000:00001",
+        "extent": "III, VI, 66 p",
+        "bookid": "MMKB39:250148000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "date": "1958",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB46:263699000",
+        "language": "Nederlands",
+        "publisher": [
+          "Vrijzinnig Christelijke Jeugd Centrale",
+          "[Vrijzinnig Christelijke Jeugd Centrale"
+        ],
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Vrijzinnig Christelijke Jeugd Centrale",
+          "jeugdpastoraat",
+          "Onderwijs, opvoeding"
+        ],
+        "title": "Pinkster '58",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB46",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Vrijzinnig Christelijke Jeugd Centrale",
+          "[Utrecht]"
+        ],
+        "publisherString": "Vrijzinnig Christelijke Jeugd Centrale",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446518530",
+        "subtitle": "een terugblik en een verantwoording",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB46:263699000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB46:263699000:00001",
+        "extent": "1 online resource (PDF, 34 pagina's, 16 ongenummerde pagina's platen)",
+        "bookid": "MMKB46:263699000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Hudig, C.J.",
+        "date": "1951",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB35:175440000",
+        "language": "Nederlands",
+        "publisher": "De Lange",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Zilversmeedkunst",
+          "Edelsmeedkunst",
+          "Zilverwerk",
+          "21.92 edelsmeedkunst"
+        ],
+        "title": "Zilver van de Nederlandse edelsmid",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB35",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "De Lange",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446212946",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB35:175440000:00009:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB35:175440000:00009",
+        "extent": "79 p., [48] p. pl",
+        "isPartOf": "Heemschut-serie ",
+        "bookid": "MMKB35:175440000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Nijhoff, M.",
+        "date": "1950",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB35:176003000",
+        "language": "Nederlands",
+        "publisher": "Daamen",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Toneelstukken (teksten)",
+          "Religieuze toneelstukken (teksten)",
+          "18.11 Nederlandse letterkunde",
+          "Drama",
+          "474 I-II c",
+          "474 I-II c Taal- en letterkunde → Nederlandse taal-en letterkunde → Letterkunde. Teksten → Teksten 1880-heden → Toneel 1880-heden"
+        ],
+        "title": "Het heilige hout",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB35",
+        "partName": "Delpher",
+        "publisherSpatial": "'s-Gravenhage",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446218049",
+        "subtitle": "drie spelen",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB35:176003000:00002:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB35:176003000:00002",
+        "alternative": [
+          "De ster van Bethlehem",
+          "De dag des Heren",
+          "Des Heilands tuin"
+        ],
+        "extent": "1 online resource (PDF, VII, 106 pagina's)",
+        "bookid": "MMKB35:176003000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Kuiper, T.",
+        "date": "[ca. 1932]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMTRES06:239153000",
+        "language": "Nederlands",
+        "publisher": "Arbeiders-Jeugdcentrale [etc.]",
+        "source": "Tresoar",
+        "title": "Een gids voor de zelfstudie van de psychologie",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMTRES06",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam]",
+        "publisherString": "Arbeiders-Jeugdcentrale [etc.]",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446383600",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMTRES06:239153000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMTRES06:239153000:00001",
+        "extent": "16 p",
+        "isPartOf": "Boekenlijsten voor arbeiders ",
+        "bookid": "MMTRES06:239153000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "facets": [
+      {
+        "name": "periode",
+        "values": [
+          "0/16e_eeuw/ (5)",
+          "0/17e_eeuw/ (2)",
+          "0/18e_eeuw/ (169)",
+          "0/19e_eeuw/ (135)",
+          "0/20e_eeuw/ (8766)",
+          "0/21e_eeuw/ (119)"
+        ]
+      },
+      {
+        "name": "doctype",
+        "values": [
+          " (626)",
+          "Academische rede (1)",
+          "Autobiografie (26)",
+          "Avonturenroman (2)",
+          "Bibliografie Bibliografie (17)",
+          "Bijbelse roman (3)",
+          "Biografie (9)",
+          "Bloemlezing (6)",
+          "Catalogus (11)",
+          "Collectieve biografie  (1)",
+          "Congres (9)",
+          "Detectiveroman (12)",
+          "Dierenleven (2)",
+          "Dokters-, verpleegsters- en ziekenhuisroman (3)",
+          "Drama (22)",
+          "Encyclopedie (17)",
+          "Erotische verhalen (1)",
+          "Essay (1)",
+          "Familieroman (13)",
+          "Feestbundel (23)",
+          "Fictie (227)",
+          "Gedenkbundel (1)",
+          "Griezelverhaal (1)",
+          "Handboek (3)",
+          "Handelseditie van proefschrift (3)",
+          "Historische roman (35)",
+          "Humoristische roman (8)",
+          "Index (1)",
+          "Individuele biografie (32)",
+          "Jeugd (32)",
+          "Kerstverhaal (6)",
+          "Kinderboek (684)",
+          "Kinderleven (2)",
+          "Mengelwerk (1)",
+          "Naslagwerk (algemeen) (3)",
+          "Niet nader omschreven (2)",
+          "Non-fictie  (400)",
+          "Novelle(n) (1)",
+          "Oorlogsroman (2)",
+          "Overheidsinstelling (1)",
+          "Politieke roman (2)",
+          "Poëzie (39)",
+          "Proefschrift (11)",
+          "Protestants milieu (7)",
+          "Psychologische roman (20)",
+          "Rijksoverheid en provinciaal bestuur (5)",
+          "Roman (43)",
+          "Roman over het rassenvraagstuk (2)",
+          "Rooms-katholiek milieu (1)",
+          "Science fiction (5)",
+          "Secundaire jeugdliteratuur (56)",
+          "Sociale roman (11)",
+          "Streek- en boerenroman (17)",
+          "Stripverhaal (9)",
+          "Tekstuitgave (1)",
+          "Thriller (3)",
+          "Verhalenbundel (81)",
+          "Verzetsroman (2)",
+          "Volwassenen (518)",
+          "Woordenboek (26)",
+          "Zeeverhaal (3)"
+        ]
+      }
+    ]
+  },
+  "Brug vernietiging kranten": {
+    "numberOfRecords": 5,
+    "records": [
+      {
+        "date": "1966/04/20 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1966:04:20:56:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 20-04-1966 - 56",
+        "type": "Text"
+      },
+      {
+        "date": "1984/03/30 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1984:03:30:72:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 30-03-1984 - 72",
+        "type": "Text"
+      },
+      {
+        "date": "1984/03/30 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1984:03:30:90:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 30-03-1984 - 90",
+        "type": "Text"
+      },
+      {
+        "date": "1951/06/26 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1951:06:26:15:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 26-06-1951 - 15",
+        "type": "Text"
+      },
+      {
+        "date": "1939/09/11 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1939:09:11:5:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 11-09-1939 - 5",
+        "type": "Text"
+      }
+    ]
+  },
+  "Brug saboteer kranten": {
+    "numberOfRecords": 0,
+    "records": []
+  },
+  "Verzet NH kranten": {
+    "numberOfRecords": 18,
+    "records": [
+      {
+        "date": "1982/04/29 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1982:04:29:80:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 29-04-1982 - 80",
+        "type": "Text"
+      },
+      {
+        "date": "1982/04/29 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1982:04:29:84:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 29-04-1982 - 84",
+        "type": "Text"
+      },
+      {
+        "date": "1973/10/08 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1973:10:08:138:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 08-10-1973 - 138",
+        "type": "Text"
+      },
+      {
+        "date": "1951/11/23 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1951:11:23:28:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 23-11-1951 - 28",
+        "type": "Text"
+      },
+      {
+        "date": "1981/02/27 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1981:02:27:106:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 27-02-1981 - 106",
+        "type": "Text"
+      },
+      {
+        "date": "1981/02/27 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1981:02:27:44:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 27-02-1981 - 44",
+        "type": "Text"
+      },
+      {
+        "date": "1980/03/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1980:03:18:21:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-03-1980 - 21",
+        "type": "Text"
+      },
+      {
+        "date": "1980/03/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1980:03:18:12:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-03-1980 - 12",
+        "type": "Text"
+      },
+      {
+        "date": "1961/10/16 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1961:10:16:23:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 16-10-1961 - 23",
+        "type": "Text"
+      },
+      {
+        "date": "1971/11/16 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1971:11:16:47:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 16-11-1971 - 47",
+        "type": "Text"
+      }
+    ]
+  },
+  "Bezetting Zaandam kranten": {
+    "numberOfRecords": 9,
+    "records": [
+      {
+        "date": "1980/11/10 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1980:11:10:117:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 10-11-1980 - 117",
+        "type": "Text"
+      },
+      {
+        "date": "1980/11/10 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1980:11:10:40:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 10-11-1980 - 40",
+        "type": "Text"
+      },
+      {
+        "date": "1973/01/31 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1973:01:31:149:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 31-01-1973 - 149",
+        "type": "Text"
+      },
+      {
+        "date": "1973/01/31 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1973:01:31:70:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 31-01-1973 - 70",
+        "type": "Text"
+      },
+      {
+        "date": "1974/01/04 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1974:01:04:130:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 04-01-1974 - 130",
+        "type": "Text"
+      },
+      {
+        "date": "1974/01/04 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1974:01:04:148:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 04-01-1974 - 148",
+        "type": "Text"
+      },
+      {
+        "date": "1981/10/12 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1981:10:12:107:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 12-10-1981 - 107",
+        "type": "Text"
+      },
+      {
+        "date": "1981/10/12 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1981:10:12:97:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 12-10-1981 - 97",
+        "type": "Text"
+      },
+      {
+        "date": "1981/10/12 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1981:10:12:32:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 12-10-1981 - 32",
+        "type": "Text"
+      }
+    ]
+  },
+  "Bevrijding Zaandam kranten": {
+    "numberOfRecords": 1,
+    "records": [
+      {
+        "date": "1970/03/05 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1970:03:05:70:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 05-03-1970 - 70",
+        "type": "Text"
+      }
+    ]
+  },
+  "Weermannen kranten": {
+    "numberOfRecords": 17,
+    "records": [
+      {
+        "date": "1970/03/03 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1970:03:03:132:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 03-03-1970 - 132",
+        "type": "Text"
+      },
+      {
+        "date": "1970/03/05 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1970:03:05:130:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 05-03-1970 - 130",
+        "type": "Text"
+      },
+      {
+        "date": "1969/07/17 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1969:07:17:72:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 17-07-1969 - 72",
+        "type": "Text"
+      },
+      {
+        "date": "1969/07/17 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1969:07:17:13:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 17-07-1969 - 13",
+        "type": "Text"
+      },
+      {
+        "date": "1971/08/09 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1971:08:09:30:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 09-08-1971 - 30",
+        "type": "Text"
+      },
+      {
+        "date": "1972/08/31 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1972:08:31:38:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 31-08-1972 - 38",
+        "type": "Text"
+      },
+      {
+        "date": "1968/01/27 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1968:01:27:63:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 27-01-1968 - 63",
+        "type": "Text"
+      },
+      {
+        "date": "1963/06/12 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1963:06:12:15:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 12-06-1963 - 15",
+        "type": "Text"
+      },
+      {
+        "date": "1974/03/15 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1974:03:15:6:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 15-03-1974 - 6",
+        "type": "Text"
+      },
+      {
+        "date": "1972/05/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1972:05:19:132:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-05-1972 - 132",
+        "type": "Text"
+      }
+    ]
+  },
+  "Munitiefabriek kranten": {
+    "numberOfRecords": 134,
+    "records": [
+      {
+        "date": "1972/11/30 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1972:11:30:13:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 30-11-1972 - 13",
+        "type": "Text"
+      },
+      {
+        "date": "1982/05/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1982:05:18:70:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-05-1982 - 70",
+        "type": "Text"
+      },
+      {
+        "date": "1965/12/31 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1965:12:31:33:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 31-12-1965 - 33",
+        "type": "Text"
+      },
+      {
+        "date": "1969/04/08 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1969:04:08:51:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 08-04-1969 - 51",
+        "type": "Text"
+      },
+      {
+        "date": "1972/11/30 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1972:11:30:93:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 30-11-1972 - 93",
+        "type": "Text"
+      },
+      {
+        "date": "1960/06/22 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1960:06:22:54:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 22-06-1960 - 54",
+        "type": "Text"
+      },
+      {
+        "date": "1983/07/12 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:07:12:31:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 12-07-1983 - 31",
+        "type": "Text"
+      },
+      {
+        "date": "1983/07/12 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:07:12:121:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 12-07-1983 - 121",
+        "type": "Text"
+      },
+      {
+        "date": "1983/07/12 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:07:12:19:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 12-07-1983 - 19",
+        "type": "Text"
+      },
+      {
+        "date": "1982/05/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1982:05:18:119:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-05-1982 - 119",
+        "type": "Text"
+      }
+    ]
+  },
+  "Munitiefabriek boeken": {
+    "numberOfRecords": 196,
+    "records": [
+      {
+        "date": "[1972]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB50:292984000",
+        "language": "Nederlands",
+        "publisher": "Mondial Boekimport",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Ballonstrips",
+          "stripverhalen",
+          "Stripverhaal",
+          "Kinderboeken, stripverhalen"
+        ],
+        "title": "Wraak",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB50",
+        "partName": "Delpher",
+        "publisherSpatial": "Baarn",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448519933",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB50:292984000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB50:292984000:00001",
+        "extent": "1 online resource (PDF, 128 pagina's)",
+        "isPartOf": "Superstrip ",
+        "bookid": "MMKB50:292984000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Toonder, Marten",
+        "date": "[1973]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB50:298819000",
+        "language": "Nederlands",
+        "publisher": "Muinck",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "stripverhalen",
+          "Stripverhaal",
+          "Stripverhaal",
+          "Kinderboeken, stripverhalen"
+        ],
+        "title": "Tom Poes en de gebroeders weeromstuit",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB50",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "Muinck",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448500299",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB50:298819000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB50:298819000:00001",
+        "extent": "31 p",
+        "isPartOf": "Tom Poes. Serie 3 ",
+        "bookid": "MMKB50:298819000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "contributor": "Stripschap",
+        "creator": "Toonder, Marten",
+        "date": "1978",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB50:299189000",
+        "language": "Nederlands",
+        "publisher": "De Bezige Bij",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Kolomstrips",
+          "stripverhalen",
+          "Stripverhaal",
+          "Stripverhaal",
+          "Kinderboek",
+          "Kinderboeken, stripverhalen",
+          "1505 bed",
+          "1505 bed Opvoeding en onderwijs; [Kinderlectuur] → Kinderlectuur → Kinderboeken → Nederlands"
+        ],
+        "title": "De gebroeders Weromstuit",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB50",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "De Bezige Bij",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:44970713X",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB50:299189000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB50:299189000:00001",
+        "alternative": "Tom Poes en de gebroeders Weeromstuit. - Amsterdam : De Muinck, ca. 1953",
+        "extent": "60 p",
+        "isPartOf": "Avonturen van Tom Poes / door Marten Toonder ",
+        "bookid": "MMKB50:299189000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Toonder, Marten",
+        "date": "[1953]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB47:278002000",
+        "language": "Nederlands",
+        "publisher": "Muinck",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Antropomorfistische verhalen",
+          "Kolomstrips",
+          "Kinderboek"
+        ],
+        "title": "Tom Poes en de gebroeders weeromstuit",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB47",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "Muinck",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:447442023",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB47:278002000:00003:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB47:278002000:00003",
+        "extent": "31 p",
+        "isPartOf": "Tom Poes. Serie 3 ",
+        "bookid": "MMKB47:278002000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              },
+              "obligation": {
+                "DoNotDownload": ""
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              },
+              "obligation": {
+                "DoNotDownload": ""
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              },
+              "obligation": {
+                "DoNotDownload": ""
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              },
+              "obligation": {
+                "DoNotDownload": ""
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              },
+              "obligation": {
+                "DoNotDownload": ""
+              }
+            }
+          }
+        }
+      },
+      {
+        "date": "1976",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB50:299639000",
+        "language": "Nederlands",
+        "publisher": [
+          "Classics",
+          "Williams"
+        ],
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "stripverhalen",
+          "Stripverhaal",
+          "Kinderboeken, stripverhalen"
+        ],
+        "title": "Anonieme helden",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB50",
+        "partName": "Delpher",
+        "publisherSpatial": [
+          "Naarden",
+          "Turnhout"
+        ],
+        "publisherString": "Classics",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448503158",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB50:299639000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB50:299639000:00001",
+        "extent": "66 p",
+        "isPartOf": "Strijd classics ",
+        "bookid": "MMKB50:299639000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Haeringen, C.B. van",
+        "date": "1950",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB35:166972000",
+        "language": "Nederlands",
+        "publisher": "Noord-Hollandsche Uitgevers Maatschappij",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "0365 a",
+          "365 a Taal- en letterkunde → Algemene taalwetenschap; algemene literatuurwetenschap → Algemene taalwetenschap"
+        ],
+        "title": "Nieuwe synthese",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Apr 21 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB35",
+        "partName": "Delpher",
+        "publisherSpatial": "Amsterdam",
+        "publisherString": "Noord-Hollandsche Uitgevers Maatschappij",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446145335",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB35:166972000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB35:166972000:00001",
+        "extent": "22 p",
+        "isPartOf": "Mededelingen der Koninklijke Nederlandsche Akademie van Wetenschappen, Afd. Letterkunde, ISSN 0168-6968 ",
+        "bookid": "MMKB35:166972000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Boschma, Hilbrandt",
+        "date": "1917",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB33:203700000",
+        "language": "Nederlands",
+        "publisher": "Honnef",
+        "source": "Universiteitsbibliotheek Vrije Universiteit",
+        "subject": [
+          "0619",
+          "619 Geschiedenis → Algemene en Europese geschiedenis → Nieuwe geschiedenis; 1815-1918 → Tijdsgeschriften"
+        ],
+        "title": "De vredes-comedie",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMKB33",
+        "partName": "Delpher",
+        "publisherSpatial": "Rotterdam",
+        "publisherString": "Honnef",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:446912220",
+        "subtitle": "een ernstig woord aan alle vredesvrienden inzonderheid aan de leden van den Nederlandschen Anti-oorlog-raad",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB33:203700000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB33:203700000:00001",
+        "extent": "12 p",
+        "bookid": "MMKB33:203700000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "CopyrightNotEvaluated"
+              }
+            }
+          }
+        }
+      },
+      {
+        "date": "[1968]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB48:283100000",
+        "language": "Nederlands",
+        "publisher": "Uitgeverij \"Nooitgedacht\"",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Ballonstrips",
+          "stripverhalen",
+          "Stripverhaal",
+          "Kinderboeken, stripverhalen"
+        ],
+        "title": "De overval op Denemarken",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB48",
+        "partName": "Delpher",
+        "publisherSpatial": "Hilversum",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448131714",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB48:283100000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB48:283100000:00001",
+        "extent": "1 online resource (PDF, 66 pagina's)",
+        "isPartOf": "Victoria ",
+        "bookid": "MMKB48:283100000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "date": "[1965]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMKB48:283563000",
+        "language": "Nederlands",
+        "publisher": "Uitgeverij \"Nooitgedacht\"",
+        "source": "Koninklijke Bibliotheek",
+        "subject": [
+          "Ballonstrips",
+          "stripverhalen",
+          "Stripverhaal",
+          "Kinderboeken, stripverhalen"
+        ],
+        "title": "Mensenjacht",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue May 19 02:00:00 CEST 2026",
+        "digitizationProject": "MMKB48",
+        "partName": "Delpher",
+        "publisherSpatial": "Hilversum",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:448131552",
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMKB48:283563000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMKB48:283563000:00001",
+        "extent": "1 online resource (PDF, 64 pagina's)",
+        "isPartOf": "Victoria ",
+        "bookid": "MMKB48:283563000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "OCR": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "PDF": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "DENIED",
+              "advice": {
+                "UsageRights": "InCopyrightOnSiteAccessOnly"
+              }
+            }
+          }
+        }
+      },
+      {
+        "creator": "Hoiting, H.",
+        "date": "[1928]",
+        "identifier": "https://resolver.dmz.kb.nl/resolve?urn=MMTRES06:238896000",
+        "language": "Nederlands",
+        "source": "Tresoar",
+        "title": "De S.D.A.P., haar verraad en bedrog",
+        "type": [
+          "boek",
+          "online resource",
+          "text"
+        ],
+        "DelpherPublicationDate": "Tue Mar 17 01:00:00 CET 2026",
+        "digitizationProject": "MMTRES06",
+        "partName": "Delpher",
+        "recordIdentifier": "http://resolver.kb.nl/resolve?urn=PPN:44638254X",
+        "subtitle": [
+          "de verbanning der werkloozen",
+          "ons communistisch standpunt"
+        ],
+        "thumbnail": "http://resolver.kb.nl/resolve?urn=MMTRES06:238896000:00001:image",
+        "titlePage": "http://resolver.kb.nl/resolve?urn=MMTRES06:238896000:00001",
+        "extent": "13 p",
+        "bookid": "MMTRES06:238896000",
+        "extradata": {
+          "decision": {
+            "OBJECT": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "OCR": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "PDF": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "SNIPPET": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            },
+            "THUMBNAIL": {
+              "outcome": "PERMIT",
+              "advice": {
+                "UsageRights": "InCopyright"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "facets": [
+      {
+        "name": "periode",
+        "values": [
+          "0/20e_eeuw/ (194)",
+          "0/21e_eeuw/ (2)"
+        ]
+      },
+      {
+        "name": "doctype",
+        "values": [
+          " (4)",
+          "Autobiografie (1)",
+          "Fictie (4)",
+          "Jeugd (1)",
+          "Kinderboek (17)",
+          "Non-fictie  (11)",
+          "Oorlogsroman (2)",
+          "Rijksoverheid en provinciaal bestuur (1)",
+          "Roman (1)",
+          "Sociale roman (5)",
+          "Stripverhaal (6)",
+          "Verhalenbundel (2)",
+          "Volwassenen (13)",
+          "Woordenboek (3)"
+        ]
+      }
+    ]
+  },
+  "Noordzeekanaal brug kranten": {
+    "numberOfRecords": 30,
+    "records": [
+      {
+        "date": "1954/10/30 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1954:10:30:18:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 30-10-1954 - 18",
+        "type": "Text"
+      },
+      {
+        "date": "1970/12/18 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1970:12:18:65:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 18-12-1970 - 65",
+        "type": "Text"
+      },
+      {
+        "date": "1974/10/20 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1974:10:20:67:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 20-10-1974 - 67",
+        "type": "Text"
+      },
+      {
+        "date": "1983/05/19 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:05:19:50:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 19-05-1983 - 50",
+        "type": "Text"
+      },
+      {
+        "date": "1979/04/13 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1979:04:13:21:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 13-04-1979 - 21",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/03 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:03:133:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 03-08-1983 - 133",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/03 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:03:131:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 03-08-1983 - 131",
+        "type": "Text"
+      },
+      {
+        "date": "1983/08/03 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1983:08:03:30:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 03-08-1983 - 30",
+        "type": "Text"
+      },
+      {
+        "date": "1954/10/30 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1954:10:30:17:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 30-10-1954 - 17",
+        "type": "Text"
+      },
+      {
+        "date": "1957/11/30 00:00:00",
+        "identifier": "http://resolver.kb.nl/resolve?urn=anp:1957:11:30:28:mpeg21",
+        "language": "dut",
+        "rights": "ANP",
+        "title": "ANP Nieuwsbericht - 30-11-1957 - 28",
+        "type": "Text"
+      }
+    ]
+  }
+}
